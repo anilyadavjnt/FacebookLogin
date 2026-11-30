@@ -39,4 +39,3 @@ iOS Developer | Swift | UIKit
 ---
 
 **Note:** This is an educational project inspired by Facebook. It is not affiliated with or endorsed by Meta Platforms, Inc.
-
